@@ -1,0 +1,4 @@
+generic_name,brand_names,drug_class,renal_flag,pregnancy_category
+DrugA,BrandAlpha|AlphaMax,ClassOne,1,C
+DrugB,BrandBeta,ClassTwo,0,X
+DrugC,BrandGamma,ClassOne,0,B
